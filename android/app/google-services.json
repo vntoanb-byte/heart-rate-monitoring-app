@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "647355502800",
+    "firebase_url": "https://health-monitoring-system-78d19-default-rtdb.firebaseio.com",
+    "project_id": "health-monitoring-system-78d19",
+    "storage_bucket": "health-monitoring-system-78d19.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647355502800:android:44a04817f9f21a7003ced5",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "647355502800-pofb9pj5275uh9acn213oha82rr1ksak.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_app",
+            "certificate_hash": "6791a73dc5b8f219fb48e8952ce0e0bc78fb2c63"
+          }
+        },
+        {
+          "client_id": "647355502800-dov2np1gmrcttbu960kkqk5rer6riso8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVfAqssG_aYHaYjeNT58EVctk4vKpmHCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "647355502800-dov2np1gmrcttbu960kkqk5rer6riso8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

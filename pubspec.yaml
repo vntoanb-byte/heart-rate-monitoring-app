@@ -1,0 +1,32 @@
+name: health_monitoring_app
+description: "Health Monitoring System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Đồng bộ hóa các bản phát hành Firebase thế hệ mới để tương thích hoàn toàn với Flutter Web
+  firebase_core: ^4.9.0
+  firebase_auth: ^6.5.1
+  firebase_database: ^12.4.1
+  
+  # Cập nhật các thư viện bổ trợ lên phiên bản ổn định tương ứng
+  fl_chart: ^0.68.0
+  intl: ^0.20.2
+  provider: ^6.1.5+1
+  google_sign_in: 6.2.1
+  flutter_map: ^8.3.0
+  latlong2: ^0.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
